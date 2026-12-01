@@ -10,7 +10,7 @@ Implementations of core machine learning and optimization algorithms, built from
 | 3 | **PCA vs. Mode Shapes** | Dimensionality reduction on multi-DOF spring systems, PCA vs. eigenmode comparison, noise robustness | [`03-pca-mode-shapes/`](./03-pca-mode-shapes) |
 | 4 | **Neural Networks** | Regression (sin(x) approximation), hyperparameter sweeps (depth, width, learning rate, activation), classification for an electrostatically actuated MEMS switch | [`04-neural-networks/`](./04-neural-networks) |
 
-## What's in each project
+## Brief Description
 
 **1. Gradient Descent** — A from-scratch steepest descent optimizer (separated into function evaluation, gradient computation, and the update loop), tested on `f(x) = (x-2)²` and a two-variable quadratic. Includes a study of how the condition number of the Hessian (via the parameter `a` in `x² + ay²`) affects convergence, and how learning rate choice interacts with it.
 
